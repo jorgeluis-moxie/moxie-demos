@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rey's Window Tinting | Stockton, CA</title>
+<meta name="description" content="Auto, residential and commercial window tinting in Stockton, CA. Paint protection and vehicle wraps. Serving the area since 2007. Call (209) 507-2705.">
+<style>
+  :root { --ink:#101828; --body:#4d5364; --line:#e3e6ec; --brand:#0f766e; --warm:#f4f8f7; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--body); line-height:1.65; background:#fff; }
+  h1,h2,h3 { color:var(--ink); line-height:1.2; margin:0 0 14px; }
+  h1 { font-size:39px; letter-spacing:-0.6px; }
+  h2 { font-size:26px; }
+  h3 { font-size:18px; }
+  a { color:var(--brand); }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 22px; }
+  header { border-bottom:1px solid var(--line); }
+  .nav { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 0; }
+  .logo { font-weight:700; color:var(--ink); font-size:18px; }
+  .logo span { display:block; font-weight:400; font-size:12px; color:var(--body); }
+  .btn { display:inline-block; background:var(--brand); color:#fff; text-decoration:none; font-weight:600; padding:12px 20px; border-radius:8px; }
+  .btn.ghost { background:#fff; color:var(--brand); border:1px solid var(--brand); }
+  .hero { background:var(--warm); border-bottom:1px solid var(--line); }
+  .hero-grid { display:grid; grid-template-columns:1.15fr 1fr; gap:44px; align-items:center; padding:58px 0 62px; }
+  .hero p.lead { font-size:18px; }
+  .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+  .trust { display:flex; flex-wrap:wrap; gap:22px; margin-top:26px; font-size:14px; color:var(--ink); font-weight:600; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:26px; }
+  form label { display:block; font-size:13px; font-weight:600; color:var(--ink); margin:14px 0 6px; }
+  input,select,textarea { width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:8px; font:inherit; color:var(--ink); background:#fbfcfe; }
+  button { margin-top:20px; width:100%; background:var(--brand); color:#fff; border:0; border-radius:8px; padding:14px; font-weight:600; font-size:15px; cursor:pointer; }
+  section { padding:60px 0; border-bottom:1px solid var(--line); }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:32px; }
+  .svc { border-top:3px solid var(--brand); padding-top:18px; }
+  .svc p { margin:0; font-size:15px; }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:44px; }
+  .stats { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin-top:24px; }
+  .stat { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .stat b { display:block; font-size:22px; color:var(--ink); }
+  .stat span { font-size:13px; }
+  .band { background:var(--ink); color:#d6dae3; }
+  .band h2 { color:#fff; }
+  footer { padding:34px 0 46px; font-size:13px; }
+  .disc { margin-top:14px; padding:14px 16px; background:var(--warm); border-radius:8px; font-size:12.5px; }
+  @media (max-width:820px) { .hero-grid,.grid3,.split { grid-template-columns:1fr; gap:26px; } h1 { font-size:31px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">Rey's Window Tinting<span>Stockton, California &middot; Since 2007</span></div>
+    <a class="btn" href="tel:+12095072705">Call (209) 507-2705</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Window film done by a certified installer.</h1>
+      <p class="lead">Auto, residential and commercial window tinting, plus paint protection film and vehicle wraps, serving Stockton and the surrounding cities since 2007.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#quote">Get started</a>
+        <a class="btn ghost" href="tel:+12095072705">Or call (209) 507-2705</a>
+      </div>
+      <div class="trust">
+        <div>Certified installer</div>
+        <div>15+ years' experience</div>
+        <div>Auto, home &amp; business</div>
+      </div>
+    </div>
+    <div class="card" id="quote">
+      <h3>Get a quote</h3>
+      <p style="margin:0;font-size:14px;">Tell us the vehicle or the property and we will price it.</p>
+      <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks — this is a sample form';">
+        <label for="n">Name</label>
+        <input id="n" name="name" required>
+        <label for="p">Phone</label>
+        <input id="p" name="phone" type="tel" required>
+        <label for="e">Email</label>
+        <input id="e" name="email" type="email">
+        <label for="s">What do you need?</label>
+        <select id="s" name="service">
+          <option>Automotive tint</option>
+          <option>Residential tinting</option>
+          <option>Commercial tinting</option>
+          <option>Paint protection film</option>
+          <option>Windshield protection</option>
+          <option>Vehicle wrap</option>
+          <option>Anti-graffiti or safety film</option>
+          <option>Not sure yet</option>
+        </select>
+        <label for="m">Details</label>
+        <textarea id="m" name="message" rows="3"></textarea>
+        <button type="submit">Request my quote</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p>Film work for vehicles, houses and business premises, from a single windshield to a full building.</p>
+    <div class="grid3">
+      <div class="svc">
+        <h3>Automotive</h3>
+        <p>Automotive tint, paint protection film, windshield protection and vehicle wraps.</p>
+      </div>
+      <div class="svc">
+        <h3>Home</h3>
+        <p>Residential tinting for heat, glare and privacy, plus decorative film.</p>
+      </div>
+      <div class="svc">
+        <h3>Commercial</h3>
+        <p>Commercial tinting, safety and security film, and anti-graffiti film.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <h2>Fifteen years of film work</h2>
+      <p>We have been installing window film around Stockton since 2007, working in Lodi, Galt, Tracy, Manteca and Modesto as well. Certified installation matters with film: the difference between a tint that lasts and one that bubbles is almost entirely in the hands doing it.</p>
+      <p>Alongside automotive work, we handle residential and commercial tinting, paint protection, windshield protection and vehicle wraps.</p>
+      <div class="stats">
+        <div class="stat"><b>15,000+</b><span>windows tinted</span></div>
+        <div class="stat"><b>5,000+</b><span>vehicles wrapped</span></div>
+        <div class="stat"><b>15+</b><span>years in business</span></div>
+        <div class="stat"><b>2007</b><span>established in Stockton</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Where we work</h3>
+      <p style="margin:0;">Stockton, Lodi, Galt, Tracy, Manteca and Modesto.</p>
+      <p style="margin:14px 0 0;">Auto, residential and commercial film.</p>
+      <p style="margin:14px 0 0;">Certified installer, quality film, honest pricing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="border-bottom:0;">
+  <div class="wrap">
+    <h2>Get a film quote</h2>
+    <p>Call and tell us what you need covered, and we will give you a number.</p>
+    <p style="margin-top:22px;"><a class="btn" href="tel:+12095072705" style="background:#fff;color:#101828;">Call (209) 507-2705</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong style="color:#101828;">Rey's Window Tinting &amp; Auto Security</strong><br>
+    2256 N Wilson Way, Stockton, CA 95205 &middot; (209) 507-2705<br>
+    windowtinting209@gmail.com
+    <div class="disc">
+      This page is a design sample prepared by Moxie Sites from publicly available business information. It is not the official website of Rey's Window Tinting &amp; Auto Security and has not been approved or endorsed by them. The form above is a demonstration and does not submit anywhere.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
