@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HGC Roofing Inc | Roofing Contractor in Fresno, CA</title>
+<meta name="description" content="Residential and commercial roofing in Fresno, CA. GAF Certified Plus installer with 25+ years of experience. Free consultation. Call (559) 599-2804.">
+<style>
+  :root { --ink:#1c2530; --body:#4e5764; --line:#e3e6ea; --brand:#1d5c3a; --warm:#f5f7f6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--body); line-height:1.65; background:#fff; }
+  h1,h2,h3 { color:var(--ink); line-height:1.2; margin:0 0 14px; }
+  h1 { font-size:40px; letter-spacing:-0.6px; }
+  h2 { font-size:26px; }
+  h3 { font-size:18px; }
+  a { color:var(--brand); }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 22px; }
+  header { border-bottom:1px solid var(--line); }
+  .nav { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 0; }
+  .logo { font-weight:700; color:var(--ink); font-size:18px; }
+  .logo span { display:block; font-weight:400; font-size:12px; color:var(--body); }
+  .btn { display:inline-block; background:var(--brand); color:#fff; text-decoration:none; font-weight:600; padding:12px 20px; border-radius:8px; }
+  .btn.ghost { background:#fff; color:var(--brand); border:1px solid var(--brand); }
+  .hero { background:var(--warm); border-bottom:1px solid var(--line); }
+  .hero-grid { display:grid; grid-template-columns:1.15fr 1fr; gap:44px; align-items:center; padding:60px 0 64px; }
+  .hero p.lead { font-size:18px; }
+  .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+  .trust { display:flex; flex-wrap:wrap; gap:22px; margin-top:26px; font-size:14px; color:var(--ink); font-weight:600; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:26px; }
+  form label { display:block; font-size:13px; font-weight:600; color:var(--ink); margin:14px 0 6px; }
+  input,select,textarea { width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:8px; font:inherit; color:var(--ink); background:#fbfcfe; }
+  button { margin-top:20px; width:100%; background:var(--brand); color:#fff; border:0; border-radius:8px; padding:14px; font-weight:600; font-size:15px; cursor:pointer; }
+  section { padding:60px 0; border-bottom:1px solid var(--line); }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:32px; }
+  .svc { border-top:3px solid var(--brand); padding-top:18px; }
+  .svc p { margin:0; font-size:15px; }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:44px; }
+  .badge { display:inline-block; background:var(--warm); border:1px solid var(--line); border-radius:20px; padding:5px 14px; font-size:13px; color:var(--ink); margin:0 6px 8px 0; }
+  .band { background:var(--ink); color:#d6dde2; }
+  .band h2 { color:#fff; }
+  footer { padding:34px 0 46px; font-size:13px; }
+  .disc { margin-top:14px; padding:14px 16px; background:var(--warm); border-radius:8px; font-size:12.5px; }
+  @media (max-width:820px) { .hero-grid,.grid3,.split { grid-template-columns:1fr; gap:26px; } h1 { font-size:31px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">HGC Roofing Inc<span>Fresno &amp; surrounding areas</span></div>
+    <a class="btn" href="tel:+15595992804">Call (559) 599-2804</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Quality is our commitment.</h1>
+      <p class="lead">Family owned roofing contractor in Fresno with more than 25 years in the trade. GAF Certified Plus, so your roof comes with the warranty protection that certification earns.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#quote">Free consultation</a>
+        <a class="btn ghost" href="tel:+15595992804">Or call (559) 599-2804</a>
+      </div>
+      <div class="trust">
+        <div>GAF Certified Plus</div>
+        <div>25+ years' experience</div>
+        <div>Family owned</div>
+      </div>
+    </div>
+    <div class="card" id="quote">
+      <h3>Free consultation</h3>
+      <p style="margin:0;font-size:14px;">Tell us about the roof and we will arrange a visit.</p>
+      <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks — this is a sample form';">
+        <label for="n">Name</label>
+        <input id="n" name="name" required>
+        <label for="p">Phone</label>
+        <input id="p" name="phone" type="tel" required>
+        <label for="e">Email</label>
+        <input id="e" name="email" type="email">
+        <label for="s">What do you need?</label>
+        <select id="s" name="service">
+          <option>Roof repair</option>
+          <option>Roof replacement</option>
+          <option>Roof installation</option>
+          <option>Roof inspection</option>
+          <option>Gutters</option>
+          <option>Commercial roofing</option>
+          <option>Storm damage</option>
+          <option>Not sure yet</option>
+        </select>
+        <label for="m">Anything else?</label>
+        <textarea id="m" name="message" rows="3"></textarea>
+        <button type="submit">Request my consultation</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Residential and commercial roofing</h2>
+    <p>Repairs, replacements and inspections for homes and businesses across Fresno, Clovis and the surrounding communities.</p>
+    <div class="grid3">
+      <div class="svc">
+        <h3>Roofing</h3>
+        <p>Repair, replacement and new installation, in the material that suits the building.</p>
+      </div>
+      <div class="svc">
+        <h3>Commercial</h3>
+        <p>Commercial roofing systems, installations, inspections and repairs.</p>
+      </div>
+      <div class="svc">
+        <h3>Beyond the roof</h3>
+        <p>Gutters and downspouts, so the water ends up somewhere useful.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <h2>Why the certification matters</h2>
+      <p>GAF Certified Plus is not a sticker. It means our team has been trained and approved to install GAF roofing systems to the manufacturer's standard, which is what lets us offer enhanced warranty options instead of the basic one.</p>
+      <p>Family owned with over 25 years in the industry, and a reputation built on doing the job so it does not need doing again.</p>
+      <div style="margin-top:8px;">
+        <span class="badge">GAF Certified Plus</span>
+        <span class="badge">GAF enhanced warranties</span>
+        <span class="badge">25+ years</span>
+        <span class="badge">Family owned</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>What we offer</h3>
+      <p style="margin:0;">Free consultations and clear written estimates.</p>
+      <p style="margin:14px 0 0;">Residential and commercial work, no job too large or small.</p>
+      <p style="margin:14px 0 0;">A range of shingle styles and colours to match your home.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="border-bottom:0;">
+  <div class="wrap">
+    <h2>Get a free consultation</h2>
+    <p>Call and we will arrange a time to look at the roof properly.</p>
+    <p style="margin-top:22px;"><a class="btn" href="tel:+15595992804" style="background:#fff;color:#1c2530;">Call (559) 599-2804</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong style="color:#1c2530;">HGC Roofing Inc</strong><br>
+    6482 N Palm Ave, Fresno, CA 93704 &middot; (559) 599-2804<br>
+    Office@hgcroofinginc.com
+    <div class="disc">
+      This page is a design sample prepared by Moxie Sites from publicly available business information. It is not the official website of HGC Roofing Inc and has not been approved or endorsed by them. The form above is a demonstration and does not submit anywhere.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
