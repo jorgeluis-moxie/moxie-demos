@@ -26,12 +26,15 @@ a:hover{text-decoration:underline}
 .mainnav a{display:block;padding:10px 14px;border-radius:8px;color:var(--ink);font-weight:600;font-size:15px}
 .mainnav a:hover{background:var(--mist);text-decoration:none}
 .has-drop > a::after{content:"\25BE";font-size:10px;margin-left:6px;opacity:.55;position:relative;top:-1px}
+
+/* Dropdown: open ONLY while pointer is over the parent item. No :focus-within,
+   which was keeping panels stuck open after the pointer left. */
 .drop{position:absolute;top:calc(100% + 6px);left:0;min-width:250px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:8px;display:none;flex-direction:column;gap:2px}
-.has-drop:hover > .drop,.has-drop:focus-within > .drop{display:flex}
+.has-drop:hover > .drop{display:flex}
+.has-drop:not(:hover) > .drop{display:none}
 .drop a{padding:9px 12px;font-weight:500;font-size:14.5px}
 .navcta{background:var(--brand);color:#fff;font-weight:700;padding:11px 18px;border-radius:8px;white-space:nowrap}
 .navcta:hover{background:var(--brand-dark);text-decoration:none;color:#fff}
-
 .hero{background:linear-gradient(180deg,#f7f9fc 0%,#eef2f7 100%);border-bottom:1px solid var(--line)}
 .hero-inner{padding:74px 22px 66px;max-width:900px}
 .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12.5px;font-weight:700;color:var(--brand-dark);margin-bottom:14px}
@@ -117,7 +120,9 @@ details p{margin:14px 0 0}
   .mainnav{order:3;width:100%;margin-left:0}
   .mainnav ul{flex-wrap:wrap;gap:2px}
   .mainnav a{padding:8px 10px;font-size:14px}
+  /* On touch/mobile there is no hover, so present every item. */
   .drop{position:static;display:flex;min-width:0;box-shadow:none;border:0;padding:0 0 6px 14px;background:transparent}
+  .has-drop:not(:hover) > .drop{display:flex}
   .hero-inner{padding:48px 22px 44px}
   .section{padding:52px 0}
 }
