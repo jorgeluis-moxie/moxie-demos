@@ -1,11 +1,5 @@
-{
-  "name": "moxie-demos",
-  "compatibility_date": "2026-12-03",
-  "main": "worker.js",
-  "assets": {
-    "directory": "./",
-    "binding": "ASSETS",
-    "not_found_handling": "404-page",
-    "run_worker_first": false
-  }
-}
+These files were left over from an abandoned Cloudflare Workers attempt.
+
+This site runs on Cloudflare Pages, which serves these folders as static files and ignores Worker configuration entirely. The files were never used.
+
+Emptied to avoid confusion. Safe to delete.
