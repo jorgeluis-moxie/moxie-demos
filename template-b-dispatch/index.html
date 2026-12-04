@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Template B — Dispatch | Moxie Sites</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<aside class="rail">
+  <div class="mark">Summit Mechanical<span>Heating &middot; Cooling &middot; Plumbing</span></div>
+  <div class="status"><b>Open now</b>24/7 emergency dispatch</div>
+  <nav aria-label="Main">
+    <ul>
+      <li><a class="on" href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="service-area.html">Service area</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="foot">(209) 555-0188<br>hello@example-hvac.com</div>
+</aside>
+
+<main class="shell">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="kicker">Same-day service</span>
+      <h1>No heat, no cooling, no waiting until Thursday.</h1>
+      <p class="sub">Residential and light commercial HVAC across the Central Valley. Call before 2pm and we will be there today. After that, we will tell you honestly when we can come.</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:+12095550188">Call (209) 555-0188</a>
+        <a class="btn btn-o" href="services.html">What we fix</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="panel-inner">
+        <h2>Book a visit</h2>
+        <p class="fine">Describe the problem and we will call you back within the hour.</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks - this is a sample form';">
+          <div class="field"><label for="n">Name</label><input id="n" required></div>
+          <div class="field"><label for="p">Phone</label><input id="p" type="tel" required></div>
+          <div class="field"><label for="a">Address or neighbourhood</label><input id="a"></div>
+          <div class="field"><label for="s">What is happening?</label>
+            <select id="s">
+              <option>No cooling at all</option>
+              <option>No heat at all</option>
+              <option>Not keeping up / running constantly</option>
+              <option>Strange noise or smell</option>
+              <option>Water leak from the unit</option>
+              <option>Thermostat problem</option>
+              <option>Routine maintenance</option>
+              <option>New system quote</option>
+            </select>
+          </div>
+          <div class="field"><label for="u">Emergency?</label>
+            <select id="u"><option>Yes - it is unbearable right now</option><option>No - within a few days is fine</option><option>Just planning ahead</option></select>
+          </div>
+          <button type="submit">Request a callback</button>
+        </form>
+        <p class="sla">Sample form. Nothing is sent.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ticker">
+    <div class="wrap">
+      <div><strong>Before 2pm</strong>Same-day appointments, Monday to Saturday.</div>
+      <div><strong>Flat diagnostics</strong>One fee to find the fault, credited if you go ahead.</div>
+      <div><strong>Written before we start</strong>No work happens until you hear the number.</div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>What we fix</h2>
+        <p>Most calls are one of these. If you are not sure, describe the noise and we will work it out on the phone.</p>
+      </div>
+      <div class="split">
+        <div>
+          <div class="svc"><h3>Air conditioning</h3><p>Repairs, refrigerant, capacitors, compressors and full replacements.</p></div>
+          <div class="svc"><h3>Heating</h3><p>Furnaces, heat pumps, boilers and gas systems.</p></div>
+          <div class="svc"><h3>Ductwork and air quality</h3><p>Leaks, sizing, filtration and zoning.</p></div>
+          <div class="svc"><h3>Light commercial</h3><p>Rooftop units and split systems for shops and offices.</p></div>
+        </div>
+        <div>
+          <h3>Why people stay with us</h3>
+          <ul class="list">
+            <li>We answer the phone, including Saturdays.</li>
+            <li>You get told what is wrong before you get sold anything.</li>
+            <li>Diagnostic fee is credited against the repair.</li>
+            <li>Techs wear boot covers and clean up after themselves.</li>
+          </ul>
+          <p style="margin-top:20px;"><a href="pricing.html">See our pricing &rarr;</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="block-head"><h2>The numbers, plainly</h2></div>
+      <div class="row">
+        <div class="stat"><b>1 hr</b><span>Typical callback time</span></div>
+        <div class="stat"><b>Same day</b><span>For calls before 2pm</span></div>
+        <div class="stat"><b>6 days</b><span>Open Monday to Saturday</span></div>
+        <div class="stat"><b>24/7</b><span>Emergency dispatch</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <div>
+        <h2>Unit down right now?</h2>
+        <p>Call and we will tell you straight whether it is a today job or a tomorrow job.</p>
+      </div>
+      <div><a class="phone-big" href="tel:+12095550188">(209) 555-0188</a></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div><strong>Summit Mechanical</strong><p>Fictional business. Template demonstration by Moxie Sites.</p></div>
+      <div><strong>Pages</strong><ul><li><a href="services.html">Services</a></li><li><a href="service-area.html">Service area</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><strong>Sample contact</strong><p>(209) 555-0188<br>hello@example-hvac.com</p></div>
+    </div>
+    <div class="wrap disc">Sample site by Moxie Sites for a fictional HVAC company. Placeholder details throughout and the form does not submit anywhere.</div>
+  </footer>
+
+</main>
+
+<a class="callbar" href="tel:+12095550188">Call now &mdash; (209) 555-0188</a>
+
+</body>
+</html>

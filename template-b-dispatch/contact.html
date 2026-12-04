@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Template B — Dispatch</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<aside class="rail">
+  <div class="mark">Summit Mechanical<span>Heating &middot; Cooling &middot; Plumbing</span></div>
+  <div class="status"><b>Open now</b>24/7 emergency dispatch</div>
+  <nav aria-label="Main"><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="service-area.html">Service area</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a class="on" href="contact.html">Contact</a></li>
+  </ul></nav>
+  <div class="foot">(209) 555-0188<br>hello@example-hvac.com</div>
+</aside>
+
+<main class="shell">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="kicker">Contact</span>
+      <h1>Two ways to reach us, both answered.</h1>
+      <p class="sub">The phone gets answered during working hours and routed to an on-call tech after. The form gets read the same day.</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:+12095550188">Call (209) 555-0188</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="panel-inner">
+        <h2>Book a visit</h2>
+        <p class="fine">Sample form. Nothing is sent.</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks - this is a sample form';">
+          <div class="field"><label for="n">Name</label><input id="n" required></div>
+          <div class="field"><label for="p">Phone</label><input id="p" type="tel" required></div>
+          <div class="field"><label for="e">Email</label><input id="e" type="email"></div>
+          <div class="field"><label for="a">Address</label><input id="a"></div>
+          <div class="field"><label for="s">What is happening?</label>
+            <select id="s">
+              <option>No cooling at all</option><option>No heat at all</option>
+              <option>Not keeping up / running constantly</option><option>Strange noise or smell</option>
+              <option>Water leak from the unit</option><option>Thermostat problem</option>
+              <option>Routine maintenance</option><option>New system quote</option>
+            </select>
+          </div>
+          <div class="field"><label for="u">How soon?</label>
+            <select id="u"><option>Today if possible</option><option>This week</option><option>This month</option><option>Just planning ahead</option></select>
+          </div>
+          <div class="field"><label for="m">Anything else?</label><textarea id="m" rows="3"></textarea></div>
+          <button type="submit">Request a callback</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap split">
+      <div>
+        <h2>Reach us directly</h2>
+        <ul class="list">
+          <li>Phone &mdash; (209) 555-0188 (sample)</li>
+          <li>Email &mdash; hello@example-hvac.com (sample)</li>
+          <li>Hours &mdash; Monday to Saturday, 7am to 7pm</li>
+          <li>Emergency &mdash; 24/7 on-call dispatch</li>
+        </ul>
+      </div>
+      <div>
+        <div class="block-head" style="margin-bottom:18px;"><h3>Before you call</h3></div>
+        <p>It speeds things up if you know the brand and rough age of the system, and whether it is a heat pump or a gas furnace. If you do not know, that is fine too.</p>
+        <p><a href="services.html">What we fix &rarr;</a> &nbsp; <a href="pricing.html">Pricing &rarr;</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div><strong>Summit Mechanical</strong><p>Fictional business. Template demonstration by Moxie Sites.</p></div>
+      <div><strong>Pages</strong><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="service-area.html">Service area</a></li><li><a href="pricing.html">Pricing</a></li></ul></div>
+      <div><strong>Sample contact</strong><p>(209) 555-0188<br>hello@example-hvac.com</p></div>
+    </div>
+    <div class="wrap disc">Sample site by Moxie Sites for a fictional HVAC company. Placeholder details throughout.</div>
+  </footer>
+</main>
+<a class="callbar" href="tel:+12095550188">Call now &mdash; (209) 555-0188</a>
+</body>
+</html>
