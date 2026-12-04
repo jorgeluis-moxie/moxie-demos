@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[BUSINESS NAME] | [TRADE] in [CITY]</title>
+<meta name="description" content="[ONE SENTENCE: what you fix, how fast you get there, and where you work].">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<aside class="rail">
+  <div class="mark">[BUSINESS NAME]<span>[TRADE] &middot; [CITY]</span></div>
+  <div class="status"><b>[OPEN NOW / STATUS]</b>[AVAILABILITY, e.g. 24/7 emergency dispatch]</div>
+  <nav aria-label="Main">
+    <ul>
+      <li><a class="on" href="index.html">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#area">Service area</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="foot">[PHONE]<br>[EMAIL]</div>
+</aside>
+
+<main class="shell">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="kicker">[BADGE, e.g. Same-day service]</span>
+      <h1>[MAIN HEADLINE &mdash; the promise, in one line]</h1>
+      <p class="sub">[TWO SENTENCES: what you fix, how quickly you get there, and what happens if you cannot.]</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:[PHONE]">Call [PHONE]</a>
+        <a class="btn btn-o" href="#services">What we fix</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="panel-inner">
+        <h2>[FORM HEADING, e.g. Book a visit]</h2>
+        <p class="fine">[How fast you respond to the form.]</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks - this form is not connected yet';">
+          <div class="field"><label for="n">Name</label><input id="n" required></div>
+          <div class="field"><label for="p">Phone</label><input id="p" type="tel" required></div>
+          <div class="field"><label for="a">Address or neighbourhood</label><input id="a"></div>
+          <div class="field"><label for="s">What is happening?</label>
+            <select id="s">
+              <option>[PROBLEM 1]</option>
+              <option>[PROBLEM 2]</option>
+              <option>[PROBLEM 3]</option>
+              <option>[PROBLEM 4]</option>
+              <option>[PROBLEM 5]</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field"><label for="u">How urgent?</label>
+            <select id="u"><option>Today if possible</option><option>This week</option><option>Just planning ahead</option></select>
+          </div>
+          <button type="submit">[BUTTON, e.g. Request a callback]</button>
+        </form>
+        <p class="sla">Connect this form before go-live. It currently does nothing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ticker">
+    <div class="wrap">
+      <div><strong>[PROMISE 1]</strong>[One line backing it up.]</div>
+      <div><strong>[PROMISE 2]</strong>[One line backing it up.]</div>
+      <div><strong>[PROMISE 3]</strong>[One line backing it up.]</div>
+    </div>
+  </section>
+
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>What we fix</h2>
+        <p>[One or two lines. Name the most common calls, and invite the awkward ones.]</p>
+      </div>
+      <div class="split">
+        <div>
+          <div class="svc"><h3>[SERVICE 1]</h3><p>[What it covers.]</p></div>
+          <div class="svc"><h3>[SERVICE 2]</h3><p>[What it covers.]</p></div>
+          <div class="svc"><h3>[SERVICE 3]</h3><p>[What it covers.]</p></div>
+          <div class="svc"><h3>[SERVICE 4]</h3><p>[What it covers.]</p></div>
+        </div>
+        <div>
+          <h3>Why people stay with us</h3>
+          <ul class="list">
+            <li>[Reason 1 &mdash; something you actually do.]</li>
+            <li>[Reason 2 &mdash; something you actually do.]</li>
+            <li>[Reason 3 &mdash; something you actually do.]</li>
+            <li>[Reason 4 &mdash; something you actually do.]</li>
+          </ul>
+          <p style="margin-top:20px;"><a href="#pricing">See our pricing &rarr;</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="area">
+    <div class="wrap">
+      <div class="block-head"><h2>Where we work</h2><p>[List the towns rather than drawing a vague circle on a map.]</p></div>
+      <div class="split">
+        <ul class="list">
+          <li>[TOWN 1] &mdash; [typical response time]</li>
+          <li>[TOWN 2] &mdash; [typical response time]</li>
+          <li>[TOWN 3] &mdash; [typical response time]</li>
+          <li>[TOWN 4] &mdash; [typical response time]</li>
+          <li>[TOWN 5] &mdash; [typical response time]</li>
+          <li>[TOWN 6] &mdash; [typical response time]</li>
+        </ul>
+        <div>
+          <p>Outside that list? Ask anyway. [One line about how you handle the edges of the patch.]</p>
+          <p><a href="#contact">Check your address &rarr;</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="pricing">
+    <div class="wrap split">
+      <div>
+        <h2>What a visit costs, before you book it</h2>
+        <p>[Explain your call-out charge and why it is fair. Most competitors hide this number. Publishing it is the thing that makes this page worth having.]</p>
+        <ul class="list">
+          <li>Diagnostic &mdash; [$AMOUNT], credited if you proceed</li>
+          <li>[Routine service] &mdash; [$AMOUNT]</li>
+          <li>[After-hours callout] &mdash; [$AMOUNT] plus the repair</li>
+          <li>[Bigger work] &mdash; quoted per property, no flat rate</li>
+        </ul>
+        <p class="fine">Sample figures from the template. Replace with the real ones before this goes live.</p>
+      </div>
+      <div>
+        <div class="block-head" style="margin-bottom:18px;"><h3>Before we start, you get</h3></div>
+        <ul class="list">
+          <li>A written estimate for the work.</li>
+          <li>[The alternative cost alongside it, if there is one.]</li>
+          <li>The option to stop there and pay only the diagnostic.</li>
+          <li>No work until you approve the number.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="contact">
+    <div class="wrap split">
+      <div>
+        <h2>Reach us directly</h2>
+        <ul class="list">
+          <li>Phone &mdash; [PHONE]</li>
+          <li>Email &mdash; [EMAIL]</li>
+          <li>Hours &mdash; [DAYS AND TIMES]</li>
+          <li>Emergency &mdash; [WHAT YOU OFFER OUT OF HOURS]</li>
+        </ul>
+        <p class="fine">[Licence number and insurance line, if the trade needs it.]</p>
+      </div>
+      <div>
+        <div class="block-head" style="margin-bottom:18px;"><h3>Before you call</h3></div>
+        <p>[Two or three things that speed up a diagnosis. Tell them it is fine not to know.]</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <div><h2>[CLOSING LINE]</h2><p>[One sentence of reassurance.]</p></div>
+      <div><a class="phone-big" href="tel:[PHONE]">[PHONE]</a></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div><strong>[BUSINESS NAME]</strong><p>[ADDRESS]</p></div>
+      <div><strong>On this page</strong><ul>
+        <li><a href="#services">Services</a></li><li><a href="#area">Service area</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#contact">Contact</a></li>
+      </ul></div>
+      <div><strong>Contact</strong><p>[PHONE]<br>[EMAIL]</p></div>
+    </div>
+    <div class="wrap buildnote">
+      <p><strong>Build notes.</strong> Replace every [BRACKETED] value, including the page title and meta description in the head. The pricing table is the strongest part of this template &mdash; fill it with real numbers, not placeholders.</p>
+      <p>Template B suits trades selling urgency: repair, plumbing, electrical service, HVAC, auto repair, pest control. The form sits beside the headline on purpose, so an emergency visitor can act without scrolling.</p>
+    </div>
+  </footer>
+
+</main>
+
+<a class="callbar" href="tel:[PHONE]">Call now &mdash; [PHONE]</a>
+
+</body>
+</html>

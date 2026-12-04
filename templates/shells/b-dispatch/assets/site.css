@@ -1,0 +1,97 @@
+/* Shell B - "Dispatch" layout. Emergency-trade shape for repair work:
+   HVAC, plumbing, electrical service, auto repair, pest control, locksmiths. */
+:root{
+  --ink:#0e1116; --body:#4b5563; --line:#e4e7eb; --accent:#d1341c; --accent-dark:#a82713;
+  --steel:#1c2531; --slate:#f3f5f8; --white:#fff; --radius:8px;
+  --shadow:0 1px 3px rgba(14,17,22,.08), 0 12px 32px rgba(14,17,22,.07);
+  --side:264px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--body);line-height:1.62;background:var(--white)}
+h1,h2,h3{color:var(--ink);line-height:1.14;margin:0 0 .55em;letter-spacing:-.5px}
+h1{font-size:clamp(32px,4.6vw,54px);font-weight:800}
+h2{font-size:clamp(22px,2.4vw,30px)}
+h3{font-size:17px}
+p{margin:0 0 1.05em}
+a{color:var(--accent-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.rail{position:fixed;top:0;left:0;bottom:0;width:var(--side);background:var(--steel);color:#b9c2cd;display:flex;flex-direction:column;padding:26px 20px;z-index:60}
+.rail .mark{font-weight:800;color:#fff;font-size:18px;line-height:1.25;letter-spacing:-.4px}
+.rail .mark span{display:block;font-weight:400;font-size:12.5px;color:#8b96a3;letter-spacing:0}
+.rail .status{margin:18px 0 26px;padding:11px 13px;border-radius:var(--radius);background:#232d3b;font-size:12.5px;color:#cfd6df}
+.rail .status b{display:block;color:#7ddc9a;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:3px}
+.rail nav ul{list-style:none;padding:0;margin:0}
+.rail nav li{margin-bottom:2px}
+.rail nav a{display:block;padding:11px 13px;border-radius:6px;color:#c6cedb;font-weight:600;font-size:14.5px}
+.rail nav a:hover{background:#232d3b;color:#fff;text-decoration:none}
+.rail nav a.on{background:var(--accent);color:#fff}
+.rail .foot{margin-top:auto;font-size:12.5px;color:#8b96a3;border-top:1px solid #2b3646;padding-top:18px}
+.rail .foot a{color:#c6cedb}
+.shell{margin-left:var(--side)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;border-bottom:1px solid var(--line)}
+.hero-copy{padding:74px 54px 64px;align-self:center}
+.kicker{display:inline-block;background:#fdecea;color:var(--accent-dark);font-weight:700;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:20px;margin-bottom:20px}
+.hero-copy p.sub{font-size:clamp(16.5px,1.6vw,19px);max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:14px 22px;border-radius:var(--radius)}
+.btn:hover{background:var(--accent-dark);color:#fff;text-decoration:none}
+.btn-o{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-o:hover{background:var(--slate);color:var(--ink)}
+.hero-panel{background:var(--slate);border-left:1px solid var(--line);padding:60px 46px;display:flex;align-items:center}
+.panel-inner{width:100%}
+.panel-inner h2{font-size:21px;margin-bottom:4px}
+.panel-inner .fine{font-size:13.5px;color:#6b7280;margin-bottom:18px}
+.field{margin-bottom:13px}
+.field label{display:block;font-size:12.5px;font-weight:700;color:var(--ink);margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:6px;font:inherit;font-size:14.5px;color:var(--ink);background:#fff}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);border-color:var(--accent);outline-offset:1px}
+.panel-inner button{width:100%;margin-top:6px;background:var(--accent);color:#fff;border:0;border-radius:var(--radius);padding:14px;font-weight:700;font-size:15px;cursor:pointer}
+.panel-inner button:hover{background:var(--accent-dark)}
+.sla{margin-top:14px;font-size:12.5px;color:#6b7280;text-align:center}
+.block{padding:68px 0;border-bottom:1px solid var(--line)}
+.block.alt{background:var(--slate)}
+.block-head{max-width:62ch;margin-bottom:30px}
+.split{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:start}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:13px 0 13px 34px;border-bottom:1px solid var(--line);position:relative}
+.list li::before{content:"\2713";position:absolute;left:0;top:13px;color:var(--accent);font-weight:800}
+.svc{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin-bottom:22px}
+.svc h3{margin-bottom:.25em}
+.svc p{margin-bottom:0;font-size:15px}
+.ticker{background:var(--steel);color:#c6cedb}
+.ticker .wrap{padding:42px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.ticker strong{display:block;color:#fff;font-size:16px;margin-bottom:4px}
+.cta{background:var(--ink);color:#aeb8c4}
+.cta .wrap{padding:56px 22px;display:flex;flex-wrap:wrap;gap:26px;align-items:center;justify-content:space-between}
+.cta h2{color:#fff;margin:0}
+.cta p{margin:0;max-width:44ch}
+.phone-big{font-size:clamp(22px,3vw,32px);font-weight:800;color:#fff;letter-spacing:-.6px}
+.foot{padding:44px 0 38px;background:#0b0f14;color:#8b96a3;font-size:14px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:32px;padding-bottom:24px}
+.foot strong{display:block;color:#fff;margin-bottom:9px;font-size:14.5px}
+.foot ul{list-style:none;padding:0;margin:0}
+.foot li{margin-bottom:6px}
+.foot a{color:#c6cedb}
+.buildnote{border-top:1px solid #1e2733;padding-top:18px;font-size:12.5px;color:#6b7583}
+.buildnote p{margin:0 0 .7em}
+.callbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:70;background:var(--accent);color:#fff;text-align:center;padding:15px;font-weight:700;font-size:16px}
+.callbar a{color:#fff;text-decoration:none}
+@media (max-width:1000px){ .ticker .wrap{grid-template-columns:1fr;gap:20px} }
+@media (max-width:900px){
+  .rail{position:static;width:auto;flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px;padding:14px 18px}
+  .rail .mark{margin:0 12px 0 0}
+  .rail .status,.rail .foot{display:none}
+  .rail nav{width:100%}
+  .rail nav ul{display:flex;flex-wrap:wrap;gap:2px}
+  .rail nav a{padding:8px 12px;font-size:14px}
+  .shell{margin-left:0}
+  .hero{grid-template-columns:1fr}
+  .hero-copy{padding:46px 22px 38px}
+  .hero-panel{border-left:0;border-top:1px solid var(--line);padding:34px 22px 38px}
+  .split{grid-template-columns:1fr;gap:30px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .callbar{display:block}
+  body{padding-bottom:58px}
+}

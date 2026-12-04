@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[BUSINESS NAME] | [TRADE] in [CITY]</title>
+<meta name="description" content="[ONE SENTENCE: what you do, who for, and where].">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap mast">
+    <a class="brand" href="index.html">[BUSINESS NAME]<span>[TRADE] &middot; [CITY], [STATE]</span></a>
+    <nav class="mainnav" aria-label="Main">
+      <ul>
+        <li class="has-drop"><a href="#services">Services</a>
+          <ul class="drop">
+            <li><a href="#services">[SERVICE 1]</a></li>
+            <li><a href="#services">[SERVICE 2]</a></li>
+            <li><a href="#services">[SERVICE 3]</a></li>
+            <li><a href="#services">[SERVICE 4]</a></li>
+          </ul>
+        </li>
+        <li class="has-drop"><a href="#about">Company</a>
+          <ul class="drop">
+            <li><a href="#about">About us</a></li>
+            <li><a href="#about">Our team</a></li>
+            <li><a href="#area">Service area</a></li>
+            <li><a href="#about">Licensing &amp; insurance</a></li>
+          </ul>
+        </li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="navcta" href="#contact">Get an estimate</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="tag">Replace every [BRACKETED] value</p>
+    <h1>[MAIN HEADLINE &mdash; the promise, in one line]</h1>
+    <p class="lede">[TWO OR THREE SENTENCES about what you do, who you do it for, and what a customer gets when they call.]</p>
+    <div class="hero-actions">
+      <a class="btn" href="#contact">Request a free estimate</a>
+      <a class="btn btn-ghost" href="#services">See what we do</a>
+    </div>
+    <ul class="chips">
+      <li>[LICENCE / CERTIFICATION]</li>
+      <li>Licensed &amp; insured</li>
+      <li>[HOURS OR AVAILABILITY]</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band strip">
+  <div class="wrap strip-inner">
+    <div><strong>[BENEFIT 1]</strong><span>[One line explaining it.]</span></div>
+    <div><strong>[BENEFIT 2]</strong><span>[One line explaining it.]</span></div>
+    <div><strong>[BENEFIT 3]</strong><span>[One line explaining it.]</span></div>
+  </div>
+</section>
+
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="block-head">
+      <h2>What we work on</h2>
+      <p>[One or two lines. Say what you do most, and invite the odd job.]</p>
+    </div>
+    <div class="grid3">
+      <a class="tile" href="#contact"><h3>[SERVICE 1]</h3><p>[What it covers.]</p><span class="tile-go">Read more &rarr;</span></a>
+      <a class="tile" href="#contact"><h3>[SERVICE 2]</h3><p>[What it covers.]</p><span class="tile-go">Read more &rarr;</span></a>
+      <a class="tile" href="#contact"><h3>[SERVICE 3]</h3><p>[What it covers.]</p><span class="tile-go">Read more &rarr;</span></a>
+      <a class="tile" href="#contact"><h3>[SERVICE 4]</h3><p>[What it covers.]</p><span class="tile-go">Read more &rarr;</span></a>
+      <a class="tile" href="#contact"><h3>[SERVICE 5]</h3><p>[What it covers.]</p><span class="tile-go">Read more &rarr;</span></a>
+      <a class="tile" href="#contact"><h3>[SERVICE 6]</h3><p>[What it covers.]</p><span class="tile-go">Read more &rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap two-col">
+    <div>
+      <h2>How a job runs</h2>
+      <ol class="steps">
+        <li><strong>You call or send the form.</strong> [What you ask them for.]</li>
+        <li><strong>We come out and look.</strong> [What happens on the visit.]</li>
+        <li><strong>Written estimate.</strong> [When they see the number.]</li>
+        <li><strong>Work and inspection.</strong> [Who handles permits, and what happens at the end.]</li>
+      </ol>
+      <p><a href="#faq">Common questions &rarr;</a></p>
+    </div>
+    <aside class="card" id="contact">
+      <h3>Request an estimate</h3>
+      <p class="fine">[How fast you reply.]</p>
+      <form class="q" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks - this form is not connected yet';">
+        <label for="name">Name</label><input id="name" required>
+        <label for="phone">Phone</label><input id="phone" type="tel" required>
+        <label for="email">Email</label><input id="email" type="email">
+        <label for="work">What do you need?</label>
+        <select id="work">
+          <option>[SERVICE 1]</option>
+          <option>[SERVICE 2]</option>
+          <option>[SERVICE 3]</option>
+          <option>[SERVICE 4]</option>
+          <option>Something else</option>
+        </select>
+        <label for="notes">Anything else?</label><textarea id="notes" rows="3"></textarea>
+        <button type="submit">Request my estimate</button>
+      </form>
+      <p class="fine">Connect this form before go-live. It currently does nothing.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="block-head"><h2>Recent work</h2><p>[Swap these for real jobs. Three is usually enough.]</p></div>
+    <div class="grid3">
+      <div class="card"><h3>[JOB 1]</h3><p>[What the problem was, and what you did.]</p></div>
+      <div class="card"><h3>[JOB 2]</h3><p>[What the problem was, and what you did.]</p></div>
+      <div class="card"><h3>[JOB 3]</h3><p>[What the problem was, and what you did.]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="about">
+  <div class="wrap two-col">
+    <div class="prose">
+      <h2>Who you are calling</h2>
+      <p>[The owner's story. How the business started, who trained whom, how long you have been at it. This is the page that turns a comparison shop into a phone call.]</p>
+      <h3>[TEAM MEMBER 1]</h3>
+      <p>[Name, role, years in the trade.]</p>
+      <h3>[TEAM MEMBER 2]</h3>
+      <p>[Name, role, years in the trade.]</p>
+    </div>
+    <aside class="card" id="area">
+      <h3>Where we work</h3>
+      <ul class="chips">
+        <li>[CITY 1]</li><li>[CITY 2]</li><li>[CITY 3]</li><li>[CITY 4]</li><li>[CITY 5]</li><li>[CITY 6]</li>
+      </ul>
+      <ul class="facts" style="margin-top:20px;">
+        <li><strong>Licence</strong> [NUMBER]</li>
+        <li><strong>Hours</strong> [DAYS AND TIMES]</li>
+        <li><strong>Phone</strong> [PHONE]</li>
+        <li><strong>Email</strong> [EMAIL]</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap prose">
+    <h2>Questions we get asked</h2>
+    <h3>[QUESTION 1]</h3><p>[Plain answer.]</p>
+    <h3>[QUESTION 2]</h3><p>[Plain answer.]</p>
+    <h3>[QUESTION 3]</h3><p>[Plain answer.]</p>
+    <h3>[QUESTION 4]</h3><p>[Plain answer.]</p>
+    <h3>[QUESTION 5]</h3><p>[Plain answer.]</p>
+  </div>
+</section>
+
+<section class="band" style="border-bottom:0;">
+  <div class="wrap" style="padding:54px 22px;">
+    <h2>[CLOSING LINE &mdash; the one thing you want them to do]</h2>
+    <p>[One sentence of reassurance.]</p>
+    <p style="margin-top:22px;"><a class="btn" href="tel:[PHONE]" style="background:#fff;color:#152238;">Call [PHONE]</a></p>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><strong>[BUSINESS NAME]</strong><p>[ADDRESS]</p></div>
+    <div><strong>On this page</strong><ul>
+      <li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#about">Company</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li>
+    </ul></div>
+    <div><strong>Contact</strong><p>[PHONE]<br>[EMAIL]</p></div>
+  </div>
+  <div class="wrap buildnote">
+    <p><strong>Build notes.</strong> Replace every [BRACKETED] value, including the page title and meta description in the head.</p>
+    <p>Template A suits trades selling workmanship: electrical, roofing, HVAC, landscaping, plumbing. One page, expandable &mdash; split it into separate service pages once the client has more to say than one screen holds.</p>
+  </div>
+</footer>
+
+</body>
+</html>
